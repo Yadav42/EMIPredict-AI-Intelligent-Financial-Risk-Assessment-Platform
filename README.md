@@ -1204,9 +1204,9 @@ to create a complete end-to-end AI application.
 
 ## 👤 Author
 
-**Shaily Yadav**
+**Devansh Yadav**
 
 B.Tech – Computer Science & Engineering
-Specialization: Artificial Intelligence & Machine Learning
+
 
 
